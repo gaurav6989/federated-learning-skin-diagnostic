@@ -1,0 +1,3 @@
+dataset,domain,image_source,test_samples,num_classes
+HAM10000,Dermoscopic,Dermatoscope,1527,7
+PAD-UFES-20,Smartphone,Mobile camera,342,6

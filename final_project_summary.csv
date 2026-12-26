@@ -1,0 +1,11 @@
+Component,Status
+Dataset,DONE
+Centralized Training,DONE
+Flat Federated Learning,DONE
+Hierarchical Federated Learning,DONE
+Differential Privacy,DONE
+Grad-CAM Explainability,DONE
+Fairness Evaluation,DONE
+Domain Shift Evaluation,DONE
+TFLite Deployment,DONE
+HFL Prediction Demo,DONE

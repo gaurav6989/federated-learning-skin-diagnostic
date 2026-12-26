@@ -1,0 +1,9 @@
+model,dataset,accuracy,macro_f1,balanced_accuracy
+Centralized,HAM,80.29,70.91,74.91
+Flat FedAvg,HAM,82.32,69.8,69.51
+Hierarchical FL,HAM,82.06,71.59,72.05
+DP-HFL,HAM,81.99,70.63,69.94
+Centralized,PAD,65.79,61.53,72.6
+Flat FedAvg,PAD,73.98,64.48,63.6
+Hierarchical FL,PAD,63.16,56.38,59.18
+DP-HFL,PAD,67.84,60.47,61.05
